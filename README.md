@@ -21,8 +21,8 @@ A simple search engine built with **Python** and **Streamlit** that retrieves th
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/your-username/NLPSearchEngine.git
-cd NLPSearchEngine
+git clone https://github.com/your-username/search_engine.git
+cd search_engine
 pip install streamlit scikit-learn
 streamlit run app.py
 ```
